@@ -25,6 +25,7 @@ _PARSER_FACTORIES = {
     ".bamboohr.com": _lazy_import("BambooHRParser", "bamboohr"),
     ".applytojob.com": _lazy_import("JazzHRParser", "jazzhr"),
     ".breezy.hr": _lazy_import("BreezyParser", "breezy"),
+    ".myworkdayjobs.com": _lazy_import("WorkdayParser", "workday"),
 }
 
 # Domain → platform name for detection without instantiating
@@ -39,6 +40,7 @@ _PLATFORM_MAP = {
     ".bamboohr.com": "bamboohr",
     ".applytojob.com": "jazzhr",
     ".breezy.hr": "breezy",
+    ".myworkdayjobs.com": "workday",
 }
 
 
